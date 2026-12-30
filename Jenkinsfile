@@ -13,7 +13,6 @@ pipeline {
                 }
             }
         }
-    stages {
         stage("Hello Groovy") {
             steps {
                 script {
