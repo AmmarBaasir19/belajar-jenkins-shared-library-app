@@ -5,6 +5,15 @@ import programmer.jenkins.Output;
 pipeline {
     agent any 
     stages {
+        stage("Global Variable") {
+            steps {
+                script {
+                    echo(author.name())
+                    echo(author.channel())
+                }
+            }
+        }
+    stages {
         stage("Hello Groovy") {
             steps {
                 script {
